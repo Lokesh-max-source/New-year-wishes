@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>शुभ नव वर्ष 2026</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'serif';
+            background: radial-gradient(circle, #3d0101, #000000);
+            color: #ffd700;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        .main-container {
+            position: relative;
+            z-index: 10;
+            padding: 10px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Ad Styling */
+        .ad-space {
+            margin: 10px 0;
+            min-height: 50px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .header-icons {
+            font-size: 30px;
+            margin-top: 10px;
+            display: flex;
+            gap: 15px;
+        }
+        .symbol { animation: pulse 1.5s infinite alternate; }
+        @keyframes pulse {
+            from { transform: scale(1); text-shadow: 0 0 5px #ffd700; }
+            to { transform: scale(1.2); text-shadow: 0 0 20px #ff0000; }
+        }
+
+        .main-gif {
+            width: 85%;
+            max-width: 350px;
+            border: 4px solid #ffd700;
+            border-radius: 15px;
+            box-shadow: 0 0 30px #ffd700;
+            margin: 15px 0;
+        }
+
+        .sender-box {
+            background: rgba(0, 0, 0, 0.7);
+            border: 2px solid #ffd700;
+            padding: 20px;
+            border-radius: 20px;
+            margin: 10px;
+            width: 85%;
+            max-width: 500px;
+        }
+
+        .sender-name {
+            font-size: 2.8rem;
+            font-weight: bold;
+            color: #ffd700;
+            text-shadow: 3px 3px 5px #000;
+            display: block;
+        }
+
+        .input-card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 25px;
+            width: 80%;
+            max-width: 320px;
+            margin-top: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+        }
+
+        input[type="text"] {
+            width: 85%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 2px solid #25d366;
+            border-radius: 30px;
+            font-size: 1rem;
+            text-align: center;
+            color: #333;
+        }
+
+        .btn-whatsapp {
+            background: #25d366;
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 30px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        
+        <div class="ad-space">
+            <script type="text/javascript">
+                atOptions = {
+                    'key' : '553caf51e8d16feb0d23f19b3750e95d',
+                    'format' : 'iframe',
+                    'height' : 50,
+                    'width' : 320,
+                    'params' : {}
+                };
+            </script>
+            <script type="text/javascript" src="https://www.highperformanceformat.com/553caf51e8d16feb0d23f19b3750e95d/invoke.js"></script>
+        </div>
+
+        <div class="header-icons">
+            <span class="symbol">🚩</span>
+            <span class="symbol">🕉️</span>
+            <span class="symbol">🚩</span>
+        </div>
+
+        <img src="newyear.gif" alt="Happy New Year" class="main-gif">
+
+        <div class="sender-box">
+            <span class="sender-name" id="name-output">दोस्त</span>
+            <p style="font-size: 1.3rem; margin: 5px 0; color: #fff;">
+                की तरफ से आपको <br> 
+                <span style="color: #ffd700; font-weight: bold;">नव वर्ष की हार्दिक शुभकामनाएं!</span>
+            </p>
+        </div>
+
+        <div class="input-card">
+            <input type="text" id="name-input" placeholder="अपना नाम यहाँ लिखें...">
+            <button class="btn-whatsapp" onclick="handleShare()">
+                <i class="fab fa-whatsapp" style="font-size: 1.4rem;"></i> 
+                WhatsApp पर भेजें
+            </button>
+        </div>
+
+        <div class="ad-space" style="margin-top: 30px;">
+            <script type="text/javascript">
+                atOptions = {
+                    'key' : '553caf51e8d16feb0d23f19b3750e95d',
+                    'format' : 'iframe',
+                    'height' : 50,
+                    'width' : 320,
+                    'params' : {}
+                };
+            </script>
+            <script type="text/javascript" src="https://www.highperformanceformat.com/553caf51e8d16feb0d23f19b3750e95d/invoke.js"></script>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script>
+        window.onload = () => {
+            const params = new URLSearchParams(window.location.search);
+            const name = params.get('n');
+            if (name) {
+                document.getElementById('name-output').innerText = decodeURIComponent(name);
+            }
+            confetti({
+                particleCount: 100,
+                spread: 70,
+                origin: { y: 0.6 }
+            });
+        };
+
+        async function handleShare() {
+            const nameInput = document.getElementById('name-input').value;
+            if (!nameInput) {
+                alert("कृपया पहले अपना नाम लिखें!");
+                return;
+            }
+
+            const baseUrl = window.location.href.split('?')[0];
+            const finalUrl = baseUrl + "?n=" + encodeURIComponent(nameInput);
+            const shareText = "🚩 *शुभ नव वर्ष 2026* 🚩\n\n*" + nameInput + "* ने आपके लिए एक खास तोहफा भेजा है.. देखने के लिए नीचे दी गई लिंक पर क्लिक करें 👇\n\n" + finalUrl;
+
+            if (navigator.share) {
+                try {
+                    await navigator.share({
+                        title: 'शुभ नव वर्ष',
+                        text: shareText
+                    });
+                } catch (err) {
+                    window.open("https://api.whatsapp.com/send?text=" + encodeURIComponent(shareText));
+                }
+            } else {
+                window.open("https://api.whatsapp.com/send?text=" + encodeURIComponent(shareText));
+            }
+        }
+    </script>
+</body>
+</html>
